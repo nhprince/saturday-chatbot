@@ -1,0 +1,14 @@
+name = "saturday-chatbot"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+account_id = "89f7e2d36d8ec57f55770ee400685f53"
+
+[[kv_namespaces]]
+binding = "CHAT_KV"
+id = "c11046b15f8040db8595ee3f8a9d1887"
+
+[vars]
+WORKER_ENV = "production"
+RATE_LIMIT_PER_MINUTE = "10"
+RATE_LIMIT_PER_DAY = "200"

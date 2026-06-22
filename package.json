@@ -1,0 +1,13 @@
+{
+  "name": "saturday-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saturday AI Chatbot — witty, efficient, precise",
+  "workspaces": ["worker", "frontend"],
+  "scripts": {
+    "dev:worker": "cd worker && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "deploy:worker": "cd worker && wrangler deploy",
+    "deploy:frontend": "cd frontend && npm run build"
+  }
+}
